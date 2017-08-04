@@ -19,11 +19,12 @@ Agenda: In development - Check out the program page for the working details.
 # Program - In development
 
 ### Definite talks/presentations
-1. Andrew Jeffrey - Intro to QGIS user group and meetup
-2. Nathan Woodrow - <Insert awarding winning talk title here>
-3. Nyall Dawson - QGIS 3.0
-4. Townhall - Topics open to the floor? Future of the Australian user group?
-
+No order, except for the introduction.
+1. Andrew Jeffrey - Introduction
+2. Nathan Woodrow
+3. Migrating to QGIS - Andrew chasing up a lead from an inner Sydney council about doing this presentation. 
+4. Nyall Dawson - QGIS 3.0
+5. Townhall - Topics open to the floor? Future of the Australian user group?
 
 ### Go to talks if we need content
 1. Andrew Jeffrey - Land cover classification with the processing toolbox.
