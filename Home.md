@@ -1,4 +1,4 @@
-# Australian QGIS user group meetup
+# Australian QGIS user group meetup 2017
 
 When: Friday the 17th November 2017
 
