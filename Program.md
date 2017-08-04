@@ -1,0 +1,14 @@
+# Program - In development
+
+### Definite talks/presentations
+1. Andrew Jeffrey - Intro to QGIS user group and meetup
+2. Nyall Dawson - QGIS 3.0
+
+### Go to talks if we need content
+1. Andrew Jeffrey - Land cover classification with the processing toolbox.
+
+### People who we would like to talk
+1. A local government, business example of someone who has made the "switch" to QGIS. Challenges, benefits realised, advice for others thinking of doing this.
+
+### Workshops
+1. Nathan and Nyall to will run a workshop or run two separate workshops? Do we run these one after the other or give users the option to split up and attend one or the other? Nathan and Nyall to pick something that they are interested in or think the community will get value from.
