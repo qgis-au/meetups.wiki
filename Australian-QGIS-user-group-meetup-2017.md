@@ -22,7 +22,7 @@ Agenda: In development - Check out the program page for the working details.
 No order, except for the introduction.
 1. Andrew Jeffrey - Introduction
 2. Nathan Woodrow
-3. Migrating to QGIS - Andrew chasing up a lead from an inner Sydney council about doing this presentation. 
+3. Migrating to QGIS - Andrew chasing up a lead for this presentation. 
 4. Nyall Dawson - QGIS 3.0
 5. Townhall - Topics open to the floor? Future of the Australian user group?
 
