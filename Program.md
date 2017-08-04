@@ -2,7 +2,7 @@
 
 ### Definite talks/presentations
 1. Andrew Jeffrey - Intro to QGIS user group and meetup
-2. Nathan Woodrow - QGIS in Australia, how we got here.
+2. Nathan Woodrow - <Insert awarding winning talk title here>
 3. Nyall Dawson - QGIS 3.0
 4. Townhall - Topics open to the floor? Future of the Australian user group?
 
