@@ -9,6 +9,7 @@
 
 ### People who we would like to talk
 1. A local government, business example of someone who has made the "switch" to QGIS. Challenges, benefits realised, advice for others thinking of doing this.
+2. People that have used QGIS to address a real world problems whether it be in government, private sector, academia, or not for profit.
 
 ### Workshops
 1. Nathan and Nyall to will run a workshop or run two separate workshops? Do we run these one after the other or give users the option to split up and attend one or the other? Nathan and Nyall to pick something that they are interested in or think the community will get value from.
