@@ -26,6 +26,8 @@ No order, except for the introduction.
 4. Nyall Dawson - QGIS 3.0
 5. Townhall - Topics open to the floor? Future of the Australian user group?
 
+Notes: Nyall has a few leads regarding people wanting to participate with presentations from the user conference. We need to follow these up.
+
 ### Go to talks if we need content
 1. Andrew Jeffrey - Land cover classification with the processing toolbox.
 
