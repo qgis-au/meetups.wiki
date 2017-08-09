@@ -2,11 +2,11 @@
 
 > Provide an in person meetup for the Australia QGIS community, where we can share use cases, news, and skills as a group. 
 
-The intention is to make the event available to any QGIS enthusiasts whether they can attend in person of not. Where possible we will make the content available online for the wider community to view and will be actively on twitter @qgisau during the event to field any questions. 
+The intention is to make the event available to any QGIS enthusiasts, whether they can attend in person or not. Where possible we will make the content available online for the wider community to view and will be active on Twitter [@qgisau](https://twitter.com/qgisau) during the event to field any questions. 
 
-We would be very interested to connect with enthusiastic QGIS users from interstate who want to gather QGIS users to watch the events recordings. If you're interested in coordinating one of these please get in touch with us via twitter @qgisau or on the mailing list. We would be keen to hear your thoughts, help out and hear how it goes.
+We would be very interested to connect with enthusiastic QGIS users from interstate who want to gather QGIS users to watch the events recordings. If you're interested in coordinating one of these please get in touch with us via Twitter [@qgisau](https://twitter.com/qgisau) or on the mailing list. We would be keen to hear your thoughts, help out and hear how it goes.
 
-# Event date
+# Event info
 
 When: Friday the 17th November 2017
 
@@ -34,10 +34,10 @@ Notes: Nyall has a few leads regarding people wanting to participate with presen
 
 ### People who we would like to talk
 1. A local government, business example of someone who has made the "switch" to QGIS. Challenges, benefits realised, advice for others thinking of doing this.
-2. People that have used QGIS to address a real world problems whether it be in government, private sector, academia, or not for profit.
+2. People that have used QGIS to address real world problems whether it be in government, private sector, academia, or not for profit.
 
 ### Workshops
-1. Nathan and Nyall to will run a workshop or run two separate workshops? Do we run these one after the other or give users the option to split up and attend one or the other? Nathan and Nyall to pick something that they are interested in or think the community will get value from.
+1. Nathan and Nyall to run a workshop or run two separate workshops? Do we run these one after the other or give users the option to split up and attend one or the other? Nathan and Nyall to pick something that they are interested in or think the community will get value from.
 
 # Venues for the QGIS meetup
 ### What are we looking for?
@@ -48,6 +48,6 @@ Somewhere that will facilitate an interactive atmosphere. We don't want to be a 
 2. [Darlington Centre](http://sydney.edu.au/dam/corporate/documents/about-us/community-and-visitors/darlington-centre-your-venue-hire.pdf). Andrew has emailed, not talked to or received any information yet. _**Pros**_ - Looks to be reasonably priced, inner city location, close to public transport (short walk from Redfern train station). **_Cons_** - 100 max capacity (not really a con as 100 people would be exceeding expectations, but doesn't seem to be as flexible as other locations for attendance expansion).
 
 ### Ideas worth exploring
-* Suggested that we look at a Sydney council which would have the capacity to host such an event. These sites generally have good internet access, projectors and rooms capable of hosting up to 100 people (public chambers).
+* Suggested that we look at a Sydney council with the capacity to host such an event. These sites generally have good internet access, projectors and rooms capable of hosting up to 100 people (public chambers).
 * Venues that promote a different type of atmosphere from a typical conference. Might be difficult with our budget constraints. There may be people in the community that have an idea worth following up.
 
