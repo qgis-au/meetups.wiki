@@ -22,7 +22,7 @@ Agenda: In development - Check out the program page for the working details.
 No order, except for the introduction.
 1. Andrew Jeffrey - Introduction
 2. Nathan Woodrow
-3. Migrating to QGIS - Andrew has a Sydney council that has shown interest in talking about this. Will follow up and confirm. 
+3. Migrating to QGIS - A Sydney council has shown interest in talking about this. Contacted speaker 13/08/17. 
 4. Andrew Harvey - QGIS and Mapillary
 5. Cameron Shorter - OSGeoLive Showcasing Open Source projects that work with QGIS.
 6. Nyall Dawson - QGIS 3.0
