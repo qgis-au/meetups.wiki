@@ -23,10 +23,11 @@ No order, except for the introduction.
 1. Andrew Jeffrey - Introduction
 2. Nathan Woodrow
 3. Migrating to QGIS - A Sydney council has shown interest in talking about this. Contacted speaker 13/08/17. 
-4. Andrew Harvey - QGIS and Mapillary
-5. Cameron Shorter - OSGeoLive Showcasing Open Source projects that work with QGIS.
-6. Nyall Dawson - QGIS 3.0
-7. Townhall - Topics open to the floor? Future of the Australian user group?
+4. Andrew Harvey - QGIS and Mapillary.
+5. Daniel Silk - QGIS at LINZ.
+6. Cameron Shorter - OSGeoLive Showcasing Open Source projects that work with QGIS.
+7. Nyall Dawson - QGIS 3.0
+8. Townhall - Topics open to the floor? Future of the Australian user group?
 
 Notes: Nyall has a few leads regarding people wanting to participate with presentations from the user conference. We need to follow these up.
 
