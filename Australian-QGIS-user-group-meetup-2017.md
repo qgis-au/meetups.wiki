@@ -27,7 +27,8 @@ No order, except for the introduction.
 5. Daniel Silk - QGIS at LINZ.
 6. Cameron Shorter - OSGeoLive Showcasing Open Source projects that work with QGIS.
 7. Nyall Dawson - QGIS 3.0
-8. Townhall - Topics open to the floor? Future of the Australian user group?
+8. Scott Strong - ICSM GDA2020
+9. Townhall - Topics open to the floor? Future of the Australian user group?
 
 Notes: Nyall has a few leads regarding people wanting to participate with presentations from the user conference. We need to follow these up.
 
