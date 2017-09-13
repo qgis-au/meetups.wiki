@@ -43,14 +43,9 @@ Notes: Nyall has a few leads regarding people wanting to participate with presen
 1. Nathan and Nyall to run a workshop or run two separate workshops? Do we run these one after the other or give users the option to split up and attend one or the other? Nathan and Nyall to pick something that they are interested in or think the community will get value from.
 
 # Venues for the QGIS meetup
-### What are we looking for?
-Somewhere that will facilitate an interactive atmosphere. We don't want to be a typical conference, where people get talked to all day long. Where possible and budget allowing, we would like a venue and setting that promotes interaction.
+### Cullen Room - University of Sydney
 
-### Where have we looked already
-1. [Cliftons](https://www.cliftons.com/venues/sydney/). Andrew has contacted and received quotation. _**Pros**_ - all inclusive, wifi, refereshments, great facilities, IT support. _**Cons**_ - Expensive, and not the best use of financial resources at this stage in our development.
-2. [Darlington Centre](http://sydney.edu.au/dam/corporate/documents/about-us/community-and-visitors/darlington-centre-your-venue-hire.pdf). Andrew has emailed 15th August, follow up with phone call. _**Pros**_ - Looks to be reasonably priced, inner city location, close to public transport (short walk from Redfern train station). **_Cons_** - 100 max capacity (not really a con as 100 people would be exceeding expectations, but doesn't seem to be as flexible as other locations for attendance expansion).
-3. [UNSW](https://www.unsw.edu.au/). Have offered a venue which has a capacity of ~25 people. Incredibly generous offer and something that we would love to take advantage of. Unfortunately we have more expressions of interest at this stage and using this venue would require us to cap the participation.
-4. [SMCFC](http://www.smcfc.com.au/northcott.html). This venue is worth looking into. CBD location close to central and museum train stations. Can seat 50 people in a classroom configuration, smallish space but might encourage a interaction and not feel like a large empty space.
+[Cullen Room](http://www.hostcosydney.com/Venues/Cullen-Room.aspx) at the University of Sydney can cater for 51 people in a classroom configuration or if wee exceed that expectation they will allow us to do 60 people in a cabaret configuration. 
 
 ### Ideas worth exploring
 * Suggested that we look at a Sydney council with the capacity to host such an event. These sites generally have good internet access, projectors and rooms capable of hosting up to 100 people (public chambers).
