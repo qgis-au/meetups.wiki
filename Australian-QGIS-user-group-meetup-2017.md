@@ -42,12 +42,9 @@ Notes: Nyall has a few leads regarding people wanting to participate with presen
 ### Workshops
 1. Nathan and Nyall to run a workshop or run two separate workshops? Do we run these one after the other or give users the option to split up and attend one or the other? Nathan and Nyall to pick something that they are interested in or think the community will get value from.
 
-# Venues for the QGIS meetup
+# Venue for the QGIS meetup
 ### Cullen Room - University of Sydney
 
 [Cullen Room](http://www.hostcosydney.com/Venues/Cullen-Room.aspx) at the University of Sydney can cater for 51 people in a classroom configuration or if wee exceed that expectation they will allow us to do 60 people in a cabaret configuration. 
 
-### Ideas worth exploring
-* Suggested that we look at a Sydney council with the capacity to host such an event. These sites generally have good internet access, projectors and rooms capable of hosting up to 100 people (public chambers).
-* Venues that promote a different type of atmosphere from a typical conference. Might be difficult with our budget constraints. There may be people in the community that have an idea worth following up.
 
