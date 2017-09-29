@@ -20,27 +20,35 @@ Agenda: In development - Check out the program page for the working details.
 
 ### Definite talks/presentations
 No order, except for the introduction.
-1. Andrew Jeffrey - Introduction
-2. Nathan Woodrow
-3. Migrating to QGIS - A Sydney council has shown interest in talking about this. Contacted speaker 13/08/17. 
-4. Andrew Harvey - QGIS and Mapillary.
-5. Daniel Silk - QGIS at LINZ.
-6. Cameron Shorter - OSGeoLive Showcasing Open Source projects that work with QGIS.
-7. Nyall Dawson - QGIS 3.0
-8. Scott Strong - ICSM GDA2020
-9. Townhall - Topics open to the floor? Future of the Australian user group?
+1. 9:00am Andrew Jeffrey - Introduction
+2. 9:10am Nyall Dawson (North Road) - QGIS 3.0 What end users need to know
+3. 9:40am Daniel Silk (LINZ) - Flip the Script 
+4. 10:05am Cameron Shorter (JiraTech OR OSGEO?) - OSGeoLive & applications that work with QGIS.
+5. 10:30am MORNING TEA BREAK 
+6. 10:45am Andrew Harvey (Alantgeo) - QGIS and Mapillary Plugin.
+7. 11:15am Scott Strong (ICSM) - GDA2020
+8. 11:40am Nyall Dawson (North Road) - Exploring the depths of madness through QGIS symbology
+9. 12:05pm Christina Ratcliff and David Gobbett (CSIRO) - QGIS tools for precision agriculture.
+10. 12:30pm LUNCH BREAK
+11. 1:00pm Workshop 1: <Title Pending> by Nathan Woodrow (TechOne)
+12. 2:50pm AFTERNOON TEA BREAK
+13. 3:10pm Workshop 2: QGIS Labelling Masterclass (Nyall Dawson, North Road)
+14. 5:00pm Andrew Jeffrey - Closing
 
-Notes: Nyall has a few leads regarding people wanting to participate with presentations from the user conference. We need to follow these up.
-
-### Go to talks if we need content
-1. Andrew Jeffrey - Land cover classification with the processing toolbox.
-
-### People who we would like to talk
-1. A local government, business example of someone who has made the "switch" to QGIS. Challenges, benefits realised, advice for others thinking of doing this.
-2. People that have used QGIS to address real world problems whether it be in government, private sector, academia, or not for profit.
 
 ### Workshops
-1. Nathan and Nyall to run a workshop or run two separate workshops? Do we run these one after the other or give users the option to split up and attend one or the other? Nathan and Nyall to pick something that they are interested in or think the community will get value from.
+Workshop 1. Details pending.
+
+Workshop 2: By Nyall Dawson
+This workshop has been designed to guide users through exploration of some of QGIS’ advanced labelling features. During this workshop we will conduct follow­-along demonstrations, teaching users how to harness the full power of QGIS’ labelling engine for their maps.
+Workshop contents:
+* Label backgrounds, buffers and shadows
+* Rule based labelling
+* Data defined properties - what they are and what the make possible
+* Obstacle layers to avoid overlap with labels
+* Controlling label priorities and z-index
+* Manual placement of label (requires linked columns)
+* Freeze/Unfreeze labels to have mixed manual/automatic placement
 
 # Venue for the QGIS meetup
 ### Cullen Room - University of Sydney
