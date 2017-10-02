@@ -25,7 +25,7 @@ No order, except for the introduction.
 3. 9:40am Daniel Silk (LINZ) - Flip the Script 
 4. 10:05am Cameron Shorter (JiraTech OR OSGEO?) - OSGeoLive & applications that work with QGIS.
 5. 10:30am MORNING TEA BREAK 
-6. 10:45am Andrew Harvey (Alantgeo) - QGIS and Mapillary Plugin.
+6. 10:45am Andrew Harvey (Alantgeo) - Mapillary for QGIS.
 7. 11:15am Scott Strong (ICSM) - GDA2020
 8. 11:40am Nyall Dawson (North Road) - Exploring the depths of madness through QGIS symbology
 9. 12:05pm Christina Ratcliff and David Gobbett (CSIRO) - QGIS tools for precision agriculture.
